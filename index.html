@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+    
+    <!-- Load jQuery Mobile CSS from computer -->
+    <link rel="stylesheet" href="jquery.mobile-1.4.5.min.css">
+    
+    <!-- Load jQuery from computer -->
+    <script src="jquery-1.11.3.min.js"></script>
+    
+    <!-- Load jQuery Mobile JS from computer -->
+    <script src="jquery.mobile-1.4.5.min.js"></script>
+    
+</head>
+<body>
+
+<!-- ========================================
+     PAGE 1: HOME
+     ======================================== -->
+<div data-role="page" id="home">
+    
+    <!-- TOP BAR - Shows Page Title -->
+    <div data-role="header" data-position="fixed">
+        <h1>My Portfolio</h1>
+    </div>
+    
+    <!-- MAIN CONTENT -->
+    <div role="main" style="padding: 20px;">
+        <h2>Welcome to My Portfolio</h2>
+        <p>Hi, I'm <b>John Doe</b></p>
+        <p>I am a <b>Web Developer</b></p>
+        <p>Click the tabs below to explore!</p>
+    </div>
+    
+    <!-- BOTTOM TAB NAVIGATION -->
+    <div data-role="navbar">
+        <ul>
+            <li><a href="#home" class="ui-btn-active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+    
+</div>
+
+
+<!-- ========================================
+     PAGE 2: ABOUT ME
+     ======================================== -->
+<div data-role="page" id="about">
+    
+    <div data-role="header" data-position="fixed">
+        <h1>About Me</h1>
+    </div>
+    
+    <div role="main" style="padding: 20px;">
+        <h2>Who Am I?</h2>
+        
+        <p>
+            <b>Name:</b> John Doe<br>
+            <b>Age:</b> 22 years old<br>
+            <b>City:</b> Mumbai, India<br>
+            <b>Study:</b> B.Tech Computer Science<br>
+            <b>Experience:</b> 2 years
+        </p>
+        
+        <h3>About Me</h3>
+        <p>I love creating beautiful websites. I am always learning new things in web development.</p>
+        
+    </div>
+    
+    <div data-role="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about" class="ui-btn-active">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+    
+</div>
+
+
+<!-- ========================================
+     PAGE 3: PROJECTS
+     ======================================== -->
+<div data-role="page" id="projects">
+    
+    <div data-role="header" data-position="fixed">
+        <h1>My Projects</h1>
+    </div>
+    
+    <div role="main" style="padding: 20px;">
+        <h2>What I Built</h2>
+        
+        <!-- PROJECT 1 -->
+        <div style="background: #f0f0f0; padding: 15px; margin: 10px 0; border-radius: 5px;">
+            <h3>Project 1: E-Commerce Website</h3>
+            <p><b>What:</b> Shopping website</p>
+            <p><b>Technology:</b> HTML, CSS, JavaScript, MySQL</p>
+            <p><b>Description:</b> Built a complete online shopping site with cart and payment</p>
+        </div>
+        
+        <!-- PROJECT 2 -->
+        <div style="background: #f0f0f0; padding: 15px; margin: 10px 0; border-radius: 5px;">
+            <h3>Project 2: Todo Application</h3>
+            <p><b>What:</b> Task manager app</p>
+            <p><b>Technology:</b> React, Firebase</p>
+            <p><b>Description:</b> Created an app to manage daily tasks and reminders</p>
+        </div>
+        
+        <!-- PROJECT 3 -->
+        <div style="background: #f0f0f0; padding: 15px; margin: 10px 0; border-radius: 5px;">
+            <h3>Project 3: Chat Application</h3>
+            <p><b>What:</b> Real-time messaging</p>
+            <p><b>Technology:</b> Node.js, Socket.io, MongoDB</p>
+            <p><b>Description:</b> Built a chat app where people can message each other instantly</p>
+        </div>
+        
+    </div>
+    
+    <div data-role="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects" class="ui-btn-active">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+    
+</div>
+
+
+<!-- ========================================
+     PAGE 4: SKILLS
+     ======================================== -->
+<div data-role="page" id="skills">
+    
+    <div data-role="header" data-position="fixed">
+        <h1>My Skills</h1>
+    </div>
+    
+    <div role="main" style="padding: 20px;">
+        <h2>What I Know</h2>
+        
+        <!-- SKILL 1 -->
+        <div style="background: #e3f2fd; padding: 10px; margin: 8px 0; border-radius: 3px;">
+            <b>HTML</b> - Advanced
+        </div>
+        
+        <!-- SKILL 2 -->
+        <div style="background: #e3f2fd; padding: 10px; margin: 8px 0; border-radius: 3px;">
+            <b>CSS</b> - Advanced
+        </div>
+        
+        <!-- SKILL 3 -->
+        <div style="background: #e3f2fd; padding: 10px; margin: 8px 0; border-radius: 3px;">
+            <b>JavaScript</b> - Advanced
+        </div>
+        
+        <!-- SKILL 4 -->
+        <div style="background: #e3f2fd; padding: 10px; margin: 8px 0; border-radius: 3px;">
+            <b>jQuery</b> - Intermediate
+        </div>
+        
+        <!-- SKILL 5 -->
+        <div style="background: #e3f2fd; padding: 10px; margin: 8px 0; border-radius: 3px;">
+            <b>React</b> - Intermediate
+        </div>
+        
+        <!-- SKILL 6 -->
+        <div style="background: #e3f2fd; padding: 10px; margin: 8px 0; border-radius: 3px;">
+            <b>Node.js</b> - Intermediate
+        </div>
+        
+        <!-- SKILL 7 -->
+        <div style="background: #e3f2fd; padding: 10px; margin: 8px 0; border-radius: 3px;">
+            <b>MongoDB</b> - Beginner
+        </div>
+        
+    </div>
+    
+    <div data-role="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills" class="ui-btn-active">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+    
+</div>
+
+
+<!-- ========================================
+     PAGE 5: CONTACT
+     ======================================== -->
+<div data-role="page" id="contact">
+    
+    <div data-role="header" data-position="fixed">
+        <h1>Contact Me</h1>
+    </div>
+    
+    <div role="main" style="padding: 20px;">
+        <h2>Get In Touch</h2>
+        
+        <!-- CONTACT DETAILS -->
+        <p>
+            <b>📧 Email:</b> john@example.com<br><br>
+            <b>📞 Phone:</b> +91 9876543210<br><br>
+            <b>💼 LinkedIn:</b> linkedin.com/in/johndoe<br><br>
+            <b>🐙 GitHub:</b> github.com/johndoe<br><br>
+            <b>🐦 Twitter:</b> @johndoe
+        </p>
+        
+        <h3>Send Me a Message</h3>
+        
+        <!-- CONTACT FORM -->
+        <form>
+            <input type="text" placeholder="Your Name" required style="padding: 10px; margin: 5px 0; width: 100%; border: 1px solid #ccc;">
+            
+            <input type="email" placeholder="Your Email" required style="padding: 10px; margin: 5px 0; width: 100%; border: 1px solid #ccc;">
+            
+            <textarea placeholder="Your Message" rows="5" style="padding: 10px; margin: 5px 0; width: 100%; border: 1px solid #ccc;"></textarea>
+            
+            <button type="submit" style="padding: 10px 20px; background: #333; color: white; border: none; border-radius: 3px; cursor: pointer; width: 100%; margin-top: 10px;">Send Message</button>
+        </form>
+        
+    </div>
+    
+    <div data-role="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact" class="ui-btn-active">Contact</a></li>
+        </ul>
+    </div>
+    
+</div>
+
+</body>
+</html>
